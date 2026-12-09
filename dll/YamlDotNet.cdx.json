@@ -1,0 +1,26 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "components": [
+    {
+      "type": "library",
+      "name": "YamlDotNet",
+      "version": "13.7.1",
+      "purl": "pkg:nuget/YamlDotNet@13.7.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b297d1f7e3914a582e30f58a2840801710212a4303d050faa8293e6a2dfe0558"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  ]
+}

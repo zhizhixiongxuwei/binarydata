@@ -1,0 +1,20 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "components": [
+    {
+      "purl": "pkg:nuget/Newtonsoft.Json@12.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "type": "library",
+      "name": "Newtonsoft.Json",
+      "version": "12.0.3"
+    }
+  ],
+  "version": 1
+}
